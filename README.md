@@ -6,16 +6,22 @@ A Claude skill that draws people in Duolingo's flat illustration style, using ru
 
 ## Install
 
-- **Claude Code:** copy the `duolingo-character-style` folder into `~/.claude/skills/` (every project) or into `.claude/skills/` inside one project.
-- **Claude apps (web or desktop):** in Settings, under Capabilities, find Skills and upload `duolingo-character-style.zip`.
+```sh
+npx skills add rossark0/rossark-duolingo-character-style
+```
 
-Claude loads the skill on its own when you ask for a Duolingo-style character. You can also name it: "use the duolingo-character-style skill".
+It also comes with the rest of Ross's skills: `npx skills add rossark0/skills`.
+
+- **Claude Code by hand:** copy the `rossark-duolingo-character-style` folder into `~/.claude/skills/` (every project) or into `.claude/skills/` inside one project.
+- **Claude apps (web or desktop):** in Settings, under Capabilities, find Skills and upload `rossark-duolingo-character-style.zip`.
+
+Claude loads the skill on its own when you ask for a Duolingo-style character. You can also name it: "use the rossark-duolingo-character-style skill".
 
 ## Why use it?
 
 Agents draw people with the wrong proportions: stick arms, beads for hands, a ball sitting on the shoulder, three thin fingers plus a thumb on every hand, a torso like a sack.
 
-This skill measures the real numbers off Duolingo's own brand guide — head width, arm thickness, hand size, the shoulder's hidden seat, the shape of the eyes — and ships a table of mistakes already made, with the fix for each. The result reads as the same hand, pose after pose.
+This skill measures the real numbers off Duolingo's own brand guide (head width, arm thickness, hand size, the shoulder's hidden seat, the shape of the eyes) and ships a table of mistakes already made, with the fix for each. The result reads as the same hand, pose after pose.
 
 ## Try it
 
@@ -25,10 +31,10 @@ This skill measures the real numbers off Duolingo's own brand guide — head wid
 
 ## Reference
 
-- **[SKILL.md](./SKILL.md)** — the rules, the proportions table, a checklist and the mistakes to avoid.
-- **[reference/measurements.md](./reference/measurements.md)** — the raw numbers and quotes from the guide.
-- **[reference/kit.mjs](./reference/kit.mjs)** — a small JavaScript kit (Node 18+, no dependencies) that draws two example characters in nine poses.
-- **[reference/render-sheet.mjs](./reference/render-sheet.mjs)** — a contact sheet of every pose. Run `node reference/render-sheet.mjs out` and open `out/sheet.svg`.
+- **[SKILL.md](./SKILL.md)**: the rules, the proportions table, a checklist and the mistakes to avoid.
+- **[reference/measurements.md](./reference/measurements.md)**: the raw numbers and quotes from the guide.
+- **[reference/kit.mjs](./reference/kit.mjs)**: a small JavaScript kit (Node 18+, no dependencies) that draws two example characters in nine poses.
+- **[reference/render-sheet.mjs](./reference/render-sheet.mjs)**: a contact sheet of every pose. Run `node reference/render-sheet.mjs out` and open `out/sheet.svg`.
 
 ## Note
 
